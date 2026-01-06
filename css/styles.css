@@ -1,0 +1,162 @@
+body{
+    background-color:#eeecea;
+    margin: 0%;
+}
+
+.d-flex{
+    margin-left: 35%;
+    margin-top: 2%;
+}
+
+/* Footer */
+footer{
+    background-color: #f54b08f5;
+    color: white;
+    height: 50px;
+    margin-top: 31%;
+    left: 0;
+    width: 100%;
+}
+
+/* Centralização do Footer */
+.rodape-1{
+    margin-top: 15px;
+    margin-left: 39%;
+    position: absolute;
+}
+
+/* Espaçamento do footer */
+.container{
+    margin-bottom: 47%;
+    position: sticky;
+}
+.container-create{
+    max-width: 50%;
+    margin-left: 25%;
+    margin-bottom: -13%;
+}
+.container-show{
+    max-width: 60%;
+    margin-left: 15%;    
+    margin-top: 5%;
+    margin-bottom: -5%;
+}
+.container-edit{
+    max-width: 50%;
+    margin-left: 25%;
+    margin-bottom: -13%;
+}
+
+/* Botões */
+.mb-3{
+    margin-left: 1%;
+    margin-top: 1%;
+}
+
+/* Estilização do Botão Voltar/Salvar/Cadastrar */
+.btn-vol{
+    background-color: #f54b08f5;
+    color: #ebe6e6;
+}
+.btn-slv{
+    background-color: #f54b08f5;
+    color: #ebe6e6;
+    
+}
+.btn-cds{
+    background-color: #f54b08f5;
+    color:#ebe6e6 ;
+}
+
+/* Títulos */
+h2{
+    margin-left: 31%;
+    font-size:50px;
+}
+
+/* Ícones */
+.lixeira{
+    color: #a70707;
+}
+.olho{
+    color: #000000;
+}
+
+/* Deixando a NavBar com um degradê */
+.navbar{
+    background-color: #f54b08f5;
+    background-image: linear-gradient(#eb571cf5, #f54b08f5); 
+    /* cria um fundo degradê (gradiente) linear, transicionando suavemente entre duas ou mais cores em uma direção específica */
+
+}
+
+/* Cor (Nome na NavBar) */
+.nav-link{
+    color: white;
+}
+
+/* Organização e estilização da exibição de contatos na página principal */
+.container-body{
+    box-shadow: 0 10px 50px -10px rgba(0,0,0,0.2);
+    height: 0 auto;
+    width: 100%;
+    margin-top: 8%;
+    margin-bottom: -28%;
+}
+
+/* Alinhamento do título principal */
+/* Adicionando uma nova fonte na página principal e demais títulos */
+.agenda {
+    margin-top: 5%;
+    margin-bottom: 3%;
+    font-family: "Orbitron", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Alinhamento do titulo (Editar Contato) */
+.agenda-ctt{
+    margin-left: 39%;
+    
+}
+
+/* Centralizando o paragrafo que adiciona um contato*/
+.p-ctt{
+    text-align: center;
+}
+
+/* Mensagem de exibição (Contato cadastrado, atualizado e excluído com sucesso) */
+.exib-msg{
+    text-align: center;
+    color: #008000;
+}
+
+/* Tabela */
+.table{
+    margin-bottom: -35%;
+}
+
+/* Espaçamento do nome do contato */
+.show-nome{
+    margin-left: 15%;
+    text-align:center;
+    margin-top: 3%;
+}
+
+/* Espaçamento dos dados do contato */
+.informacao-1{
+    margin-left: 33%;
+    margin-top: 5%;
+    font-size: 20px;
+    margin-bottom: -25%;
+}
+
+/* Ícone de perfil do usuário */
+.perfil{
+    font-size: 1200%;
+    margin-left: 48%;
+    margin-top:-7%;
+    margin-bottom: -9%;
+    color: #f54b08f5;
+}
